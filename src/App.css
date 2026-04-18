@@ -1,0 +1,63 @@
+/* Reset/Global Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'arial', sans-serif;
+  background-color: #f8f9fa;
+}
+h2
+{
+font-weight: bold;
+}
+
+/*Layout Styles */
+.container {
+  max-width: 500px;
+}
+/* Typography */
+.title{
+  text-align: center;
+  font-weight: bold;
+  color: #ff4d6d;
+  margin-bottom: 20px;
+}
+/* Card Styles */
+.card {
+  border-radius: 20px;
+  border: none;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: scale(1.02);
+}
+/* Form Styles */
+input.select{
+  border-radius: 10px !important;
+  border: 1px solid #ccc !important;
+}
+input:focus,select:focus {
+  border-color: #ff4d6d !important;
+  box-shadow:none !important;
+}
+/* Button Styles */
+.btn-primary {
+  background-color: #ff4d6d;
+  border: none;
+  border-radius: 10px;
+}
+.btn-primary:hover {
+  background-color: #e60039;
+}
+.btn-danger{
+  border-radius: 10px;
+}
+/*Utility Classes */
+.text-muted {
+  font-size: 14px;
+}
+/*Empty State Styles */
+.empty-state {
+  text-align: center;
+  color: #999;
+  margin-top: 20px;
+}
